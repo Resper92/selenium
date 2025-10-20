@@ -1,0 +1,1 @@
+body > app-root > div > alliance-jobseeker-vacancies-mobile-filters-page > div.santa-flex-grow.santa-flex.santa-flex-col.santa-space-y-20.santa-p-20 > lib-filter-list-view:nth-child(2) > div > div > div
